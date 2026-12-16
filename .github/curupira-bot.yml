@@ -1,5 +1,5 @@
 authorization:
-  mode: dry-run
+  mode: enforce
   require-linked-issue: true
   require-open-issue: true
   require-author-assignment: true
